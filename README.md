@@ -59,6 +59,8 @@ It is built to work **on your PC, not in the cloud**: your files, notes and pass
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres" height="44" alt="MySQL, PostgreSQL" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" height="40" alt="Oracle" /> |
 | **Systems** | <img src="https://skillicons.dev/icons?i=linux,windows" height="44" alt="Linux, Windows" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,vscode,ai,ps,wordpress,arduino" height="44" alt="Git, VS Code, Illustrator, Photoshop, WordPress, Arduino" /> |
+| **Desktop apps** | ![Windows Forms](https://img.shields.io/badge/Windows%20Forms-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Console apps](https://img.shields.io/badge/Console%20apps-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **Web and data access** | ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Classic ASP](https://img.shields.io/badge/Classic%20ASP-0e75b6?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![LINQ](https://img.shields.io/badge/LINQ-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![MVC](https://img.shields.io/badge/MVC-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Web API](https://img.shields.io/badge/Web%20API-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-0e75b6?style=flat-square&logo=dotnet&logoColor=white) |
 
 ---
 

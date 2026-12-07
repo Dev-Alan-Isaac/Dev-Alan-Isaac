@@ -39,12 +39,19 @@ It is built to work **on your PC, not in the cloud**: your files, notes and pass
 | | A few of the tools |
 |---|---|
 | 🎬 **Video and audio** | Video Editor with a timeline, Web Video Saver (signs in when a site asks), Video, Audio and Image Converters, Screen Recorder, GIF Maker |
-| 🧊 **3D Modeler** | Shape builder with real screw threads, nuts, worms and gears (spur, helical, herringbone), exports STL and OBJ for 3D printing |
+| 🧊 **3D Modeler** | Shape builder with real screw threads, nuts, worms and gears (spur, helical, herringbone), exports STL and OBJ for 3D printing, and a Plan tab that turns a floor plan into 3D |
 | 🖥️ **Your PC** | Installed Apps and Drivers, Services, Hardware Sensors, Game Bottleneck Checker, Resource Hogs History |
 | 🔐 **Privacy and security** | Password Vault, File Encryption, Archive Manager (7z, ZIP, TAR, with passwords), Secure File Shredder |
 | 🌐 **Network and dev** | API Tester, Port Scanner, DNS and TCP tools, Regex Tester, CSV / JSON Converter, Color Wheel |
 
-**Under the hood:** C# on .NET 10 with WPF and Material Design, separate logic from UI so the core is covered by **960+ automated tests**, bundled FFmpeg, yt-dlp and 7-Zip, and an app that installs itself without administrator rights and tells you when a new version is out.
+**Under the hood:** C# on .NET 10 with WPF and Material Design, separate logic from UI so the core is covered by **970+ automated tests**, bundled FFmpeg, yt-dlp and 7-Zip, and an app that installs itself without administrator rights and tells you when a new version is out.
+
+### 📈 Latest advancements
+
+* **3.7.4:** a live view of the app's health and logs in Settings, and one-click selection of every copy in Duplicate Finder and Find Similar Files
+* **3.7.0:** the 3D Modeler's new **Plan** tab: draw walls, rooms and floors (or trace over a picture or PDF), then raise them into 3D
+* **3.6:** the new Web Video Saver, smoother gradients in Color Wheel, removal of leftover Windows services and easier updates
+* **3.5.1:** a rebuilt timeline Video Editor, Installed Apps and Drivers, and screws, nuts and gears in the 3D Modeler
 
 👉 **[Download the latest release](https://github.com/Dev-Alan-Isaac/Smart_Tools/releases/latest)**: unzip it and run `SmartTools.exe`. Nothing else to install.
 
@@ -55,12 +62,14 @@ It is built to work **on your PC, not in the cloud**: your files, notes and pass
 | Area | What I work with |
 |:--|:--|
 | **Backend** | <img src="https://skillicons.dev/icons?i=cpp,cs,dotnet,java,py,nodejs" height="44" alt="C++, C#, .NET, Java, Python, Node.js" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=jquery,js,html,css,bootstrap" height="44" alt="jQuery, JavaScript, HTML5, CSS3, Bootstrap" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres" height="44" alt="MySQL, PostgreSQL" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" height="40" alt="Oracle" /> |
-| **Systems** | <img src="https://skillicons.dev/icons?i=linux,windows" height="44" alt="Linux, Windows" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,vscode,ai,ps,wordpress,arduino" height="44" alt="Git, VS Code, Illustrator, Photoshop, WordPress, Arduino" /> |
 | **Desktop apps** | ![Windows Forms](https://img.shields.io/badge/Windows%20Forms-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Console apps](https://img.shields.io/badge/Console%20apps-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
-| **Web and data access** | ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Classic ASP](https://img.shields.io/badge/Classic%20ASP-0e75b6?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![LINQ](https://img.shields.io/badge/LINQ-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![MVC](https://img.shields.io/badge/MVC-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Web API](https://img.shields.io/badge/Web%20API-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-0e75b6?style=flat-square&logo=dotnet&logoColor=white) |
+| **Web and data access** | ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Classic ASP](https://img.shields.io/badge/Classic%20ASP-0e75b6?style=flat-square) ![LINQ](https://img.shields.io/badge/LINQ-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![MVC](https://img.shields.io/badge/MVC-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Web API](https://img.shields.io/badge/Web%20API-0e75b6?style=flat-square&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-0e75b6?style=flat-square&logo=dotnet&logoColor=white) |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=jquery,js,html,css,bootstrap" height="44" alt="jQuery, JavaScript, HTML5, CSS3, Bootstrap" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres" height="44" alt="MySQL, PostgreSQL" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" height="40" alt="Oracle" /> ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) |
+| **Systems** | <img src="https://skillicons.dev/icons?i=linux,windows" height="44" alt="Linux, Windows" /> |
+| **IDEs** | <img src="https://skillicons.dev/icons?i=visualstudio,vscode" height="44" alt="Visual Studio, VS Code" /> ![Apache NetBeans](https://img.shields.io/badge/NetBeans%20(Java)-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white) |
+| **DevOps** | ![CI/CD](https://img.shields.io/badge/CI%2FCD-0e75b6?style=flat-square) |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,ai,ps,wordpress,arduino" height="44" alt="Git, Illustrator, Photoshop, WordPress, Arduino" /> |
 
 ---
 

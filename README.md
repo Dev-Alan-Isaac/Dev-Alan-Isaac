@@ -70,11 +70,13 @@ It works **on your PC, not in the cloud**: your files, notes and passwords are p
 
 A Windows app to keep track of your money and of what you lend to others. The data stays in files on your PC. **Version 1.0.0** is finished; the repository is private for now.
 
-* **Everyday money:** accounts, paydays, expenses, monthly budgets per category, savings goals and debts
-* **Lending:** borrowers, loans and payments, with a score for each borrower and reminders before a payment is due
-* **Calculators:** loans, vehicles, household costs and construction budgets
-* **Reports:** spending, net worth and lending charts, with printing and PDF files
-* **Safety:** a password lock that turns on when you step away and opens as soon as you type the right password, and backups
+| | What you can do |
+|:--|:--|
+| 💵 **Everyday money** | Accounts, Paydays, Expenses, Monthly Budgets, Savings Goals, Debts |
+| 🤝 **Lending** | Borrowers with a score, Loans, Payments with receipts, Reminders before a payment is due |
+| 🧮 **Calculators** | Standard, Loan, Vehicle, Household Bills, Construction Budget with a 3D view |
+| 📊 **Reports** | Spending, Net Worth and Lending charts, Printing, PDF files |
+| 🔐 **Safety** | Password Lock that turns on when you step away and opens as soon as you type the right password, Backups |
 
 ---
 

@@ -20,7 +20,7 @@ I've been coding for the last 8 years. I started with C++ and found my passion i
 | Project | What it is | Built with | Status |
 |:--|:--|:--|:--|
 | 🛠️ [**Smart Tools**](#%EF%B8%8F-smart-tools) | 120+ everyday tools in one Windows app | C#, .NET 10, WPF | [Download](https://github.com/Dev-Alan-Isaac/Smart_Tools/releases/latest) |
-| 💰 [**CoinTrace**](#-cointrace) | Personal finance and loan tracker for Windows | C#, .NET 10, WPF | In development, private for now |
+| 💰 [**CoinTrace**](#-cointrace) | Personal finance and loan tracker for Windows | C#, .NET 10, WPF | Version 1.0.0, private for now |
 | ⛏️ [**Life is Better**](#%EF%B8%8F-life-is-better) | Quality-of-life mod for Minecraft | Java, NeoForge | In development, private for now |
 
 ---
@@ -51,8 +51,9 @@ It works **on your PC, not in the cloud**: your files, notes and passwords are p
 
 ### 📈 Latest advancements
 
+* **3.12.1:** much faster video scans in Find Similar Files, and Network Connections shows each app's real name, icon and company
+* **3.12.0:** new Settings with a page per tool and a search box, documents and spreadsheets in Find Similar Files, and encrypted notes, scan results and PDF signature
 * **3.11.28:** Find Similar Files can find a short clip inside a long video or song
-* **3.11.26:** finds matches in cropped copies, copies with black bars or a logo, and by sound
 * **3.11.20:** the new **Music Studio**: make beats, play a piano roll, arrange and mix a song, then export it as MP3, WAV or MIDI
 * **3.10.12:** rebuilt Webcam, Game Controller, Microphone and Monitor tests, and a new WebSocket Client
 
@@ -64,15 +65,16 @@ It works **on your PC, not in the cloud**: your files, notes and passwords are p
 
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/UI-WPF-0e75b6?style=flat-square)
-![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.0-2ea44f?style=flat-square)
+![Languages](https://img.shields.io/badge/English%20%2B%20Spanish-555?style=flat-square)
 
-A Windows app to keep track of your money and of what you lend to others. The data stays in files on your PC.
+A Windows app to keep track of your money and of what you lend to others. The data stays in files on your PC. **Version 1.0.0** is finished; the repository is private for now.
 
-* **Everyday money:** accounts, expenses, monthly budgets per category, savings goals and debts
+* **Everyday money:** accounts, paydays, expenses, monthly budgets per category, savings goals and debts
 * **Lending:** borrowers, loans and payments, with a score for each borrower and reminders before a payment is due
 * **Calculators:** loans, vehicles, household costs and construction budgets
-* **Reports:** charts and PDF exports
-* **Safety:** password lock that also closes when you step away, and backups
+* **Reports:** spending, net worth and lending charts, with printing and PDF files
+* **Safety:** a password lock that turns on when you step away and opens as soon as you type the right password, and backups
 
 ---
 

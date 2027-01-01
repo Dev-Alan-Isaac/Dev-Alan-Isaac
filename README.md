@@ -7,7 +7,7 @@
 I've been coding for the last 8 years. I started with C++ and found my passion in building things that people actually use, from the backend to the interface. Today most of my time goes into **C# and .NET**, building desktop software for Windows, with some **Java** on the side for Minecraft mods.
 
 * 🌍  Based in Mexico
-* 🚀  Building [**Smart Tools**](https://github.com/Dev-Alan-Isaac/Smart_Tools), **CoinTrace** and **Life is Better**
+* 🚀  Building [**Smart Tools**](https://github.com/Dev-Alan-Isaac/Smart_Tools), [**CoinTrace**](https://github.com/Dev-Alan-Isaac/CoinTrace) and **Life is Better**
 * 🧠  Learning Python
 * 🤝  Open to collaborating on anything related to open source
 * 📜  Certificates: MICAI 2021, English B1 (2010) and C2 (2022), ISO 27001 and Ethical Hacking (2023, 2024)
@@ -20,7 +20,7 @@ I've been coding for the last 8 years. I started with C++ and found my passion i
 | Project | What it is | Built with | Status |
 |:--|:--|:--|:--|
 | 🛠️ [**Smart Tools**](#%EF%B8%8F-smart-tools) | 120+ everyday tools in one Windows app | C#, .NET 10, WPF | [Download](https://github.com/Dev-Alan-Isaac/Smart_Tools/releases/latest) |
-| 💰 [**CoinTrace**](#-cointrace) | Personal finance and loan tracker for Windows | C#, .NET 10, WPF | Version 1.0.0, private for now |
+| 💰 [**CoinTrace**](#-cointrace) | Personal finance and loan tracker for Windows | C#, .NET 10, WPF | [Download](https://github.com/Dev-Alan-Isaac/CoinTrace/releases/latest) |
 | ⛏️ [**Life is Better**](#%EF%B8%8F-life-is-better) | Quality-of-life mod for Minecraft | Java, NeoForge | In development, private for now |
 
 ---
@@ -63,12 +63,13 @@ It works **on your PC, not in the cloud**: your files, notes and passwords are p
 
 ## 💰 CoinTrace
 
+[![Latest release](https://img.shields.io/github/v/release/Dev-Alan-Isaac/CoinTrace?label=latest%20release&color=0e75b6&style=flat-square)](https://github.com/Dev-Alan-Isaac/CoinTrace/releases/latest)
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/UI-WPF-0e75b6?style=flat-square)
-![Version](https://img.shields.io/badge/version-1.0.0-2ea44f?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square)
 ![Languages](https://img.shields.io/badge/English%20%2B%20Spanish-555?style=flat-square)
 
-A Windows app to keep track of your money and of what you lend to others. The data stays in files on your PC. **Version 1.0.0** is finished; the repository is private for now.
+**[CoinTrace](https://github.com/Dev-Alan-Isaac/CoinTrace)** is a Windows app to keep track of your money and of what you lend to others. The data stays in files on your PC, with no account, and it tells you when a new version is out.
 
 | | What you can do |
 |:--|:--|
@@ -77,6 +78,14 @@ A Windows app to keep track of your money and of what you lend to others. The da
 | 🧮 **Calculators** | Standard, Loan, Vehicle, Household Bills, Construction Budget with a 3D view |
 | 📊 **Reports** | Spending, Net Worth and Lending charts, Printing, PDF files |
 | 🔐 **Safety** | Password Lock that turns on when you step away and opens as soon as you type the right password, Backups |
+| ☁️ **Cloud copy** | All your information in an Excel file in your OneDrive, Google Drive or Dropbox folder, Restore on another PC |
+
+### 📈 What's new in CoinTrace
+
+* **1.1.0:** a copy of everything in an Excel file in your cloud folder, and a notice when a new version is out
+* **1.0.0:** first release of the rebuilt app
+
+👉 **[Download the latest release](https://github.com/Dev-Alan-Isaac/CoinTrace/releases/latest)**: unzip it and run `CoinTrace.WPF.exe`. Nothing else to install.
 
 ---
 
